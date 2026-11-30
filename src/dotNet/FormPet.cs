@@ -12,6 +12,7 @@ using System.Numerics;
 
 using DesktopPet.Properties;
 using System.Xml;
+using static DesktopPet.LocalData;
 
 namespace DesktopPet
 {
@@ -1593,7 +1594,7 @@ namespace DesktopPet
                     return false;
                 }
 
-                if (currentWindowSize.Top != rctO.Top || currentWindowSize.Left != rctO.Left || currentWindowSize.Right != rctO.Right)
+                if ((currentWindowSize.Top != rctO.Top || currentWindowSize.Left != rctO.Left || currentWindowSize.Right != rctO.Right) && Program.MyData.GetIntValue(SettingName.StickOnWindow) > 0)
                 {
                     int oldWidth = currentWindowSize.Right - currentWindowSize.Left;
                     double ratio = oldWidth > 0 ? (double)(rctO.Right - rctO.Left) / oldWidth : 1;
