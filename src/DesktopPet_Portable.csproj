@@ -328,6 +328,7 @@
     <Content Include="Images\ico_restore.png" />
     <Content Include="Images\ico_smooth.png" />
     <Content Include="Images\ico_sound.png" />
+    <Content Include="Images\ico_stick.png" />
     <Content Include="Images\wvleft.jpg" />
     <EmbeddedResource Include="Portable\Newtonsoft.Json.dll" />
     <EmbeddedResource Include="Portable\NAudio.dll" />

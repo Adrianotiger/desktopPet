@@ -93,13 +93,13 @@ namespace DesktopPet.Properties {
         ///    attributeFormDefault=&quot;unqualified&quot;
         ///    targetNamespace=&quot;https://esheep.petrucci.ch/&quot;
         ///    xmlns=&quot;https://esheep.petrucci.ch/&quot;
-        ///    xmlns:xsd=&quot;http://www.w3.org/2001/XMLSchema&quot;&gt;
+        ///    xmlns:xsd=&quot;http://www.w3.org/2001/XMLSchema&quot;
+        ///    version=&quot;2026.11.26&quot;&gt;
         ///
         ///  &lt;xsd:annotation&gt;
         ///    &lt;xsd:documentation&gt;
         ///      Schema of the animation file (animations.xml) of a desktop pet.
-        ///      The file is read by the application (XmlData.RootNode, Xml.cs) and by the Pet Editor (XmlTools.cs).
-        ///      Structure [rest of string was truncated]&quot;;.
+        ///      The file is read by the application (XmlData.RootNode, Xml.cs) and by the Pet Editor (XmlT [rest of string was truncated]&quot;;.
         /// </summary>
         internal static string animations1 {
             get {
@@ -253,6 +253,16 @@ namespace DesktopPet.Properties {
         internal static System.Drawing.Bitmap ico_sound {
             get {
                 object obj = ResourceManager.GetObject("ico_sound", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap ico_stick {
+            get {
+                object obj = ResourceManager.GetObject("ico_stick", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

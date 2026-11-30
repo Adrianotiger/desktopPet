@@ -154,5 +154,17 @@ namespace DesktopPet.Properties {
                 this["DevPetPath"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("True")]
+        public bool Stick {
+            get {
+                return ((bool)(this["Stick"]));
+            }
+            set {
+                this["Stick"] = value;
+            }
+        }
     }
 }
