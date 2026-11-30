@@ -420,7 +420,8 @@ namespace DesktopPet
 
 				allPets = new List<OptionsPetIcon>();
 				// Make copy of list as this is an async call!
-				allPets.AddRange(form.WebPets.pets.ToList().Select(a => new OptionsPetIcon(a)));
+				var petTempList = form.WebPets.pets.ToList();
+                allPets.AddRange(petTempList.Select(a => new OptionsPetIcon(a)));
 
 				form.DevPets.ForEach( dev => {
 					strErrors += dev.Error;

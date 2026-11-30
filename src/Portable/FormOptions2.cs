@@ -1,4 +1,5 @@
-﻿using DesktopPet.Properties;
+﻿using DesktopPet.Portable;
+using DesktopPet.Properties;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
@@ -453,6 +454,9 @@ namespace DesktopPet
 
 							//if (surfaceMenu.MenuActivated) { surfaceMenu.MenuActivated = false; surfaceMenu.UnHighlight(); surfaceMenu.Invalidate(); }
 						}
+
+						//var testWin95 = new Window95();
+						//testWin95.ShowDialog();
 						break;
 					}
 				case MenuItemIndex.Close: // Close Window
@@ -468,7 +472,8 @@ namespace DesktopPet
 
 						WebPets.Reorder(menu);
 						DevPets.ForEach(devPet => { devPet.Reorder(menu); });
-						if (petsSurface != null && !petsSurface.showReadme) petsSurface.Invalidate();
+						ForceUpdatePets = true;
+                        if (petsSurface != null && !petsSurface.showReadme) petsSurface.Invalidate();
 						break;
 					}
 				case MenuItemIndex.Options: // Options
