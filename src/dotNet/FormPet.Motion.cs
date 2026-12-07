@@ -117,7 +117,8 @@ namespace DesktopPet
                 }
                 IsTossing = false;
                 SetNewAnimation(tossVertVel < 40 ? Animations.AnimationFallSoft : Animations.AnimationFallHard);
-                pictureBox1.Image = GetSprite(CurrentAnimation.Sequence.Frames[0]);
+                // (v2.1.0) Do not show the frame[0] after landing.
+                //pictureBox1.Image = GetSprite(CurrentAnimation.Sequence.Frames[0]);
                 SyncFollowHook();
             }
         }

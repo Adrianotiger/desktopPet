@@ -73,6 +73,16 @@ namespace DesktopPet
 
 			options.Add(new OptionIcons
 			{
+				Title = "Sticky",
+				Setting = SettingName.StickOnWindow,
+				IsCheckbox = true,
+				Value = Program.MyData.GetIntValue(SettingName.StickOnWindow),
+				Image = Resources.ico_stick,
+				Description = "If pets should stick to the window. If you move the window, the pet will move with it."
+			});
+
+			options.Add(new OptionIcons
+			{
 				Title = "Taskbar Focus",
 				Setting = SettingName.StealTaskbarFocus,
 				IsCheckbox = true,

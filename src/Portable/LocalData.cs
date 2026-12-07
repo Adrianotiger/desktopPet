@@ -65,6 +65,10 @@ namespace DesktopPet
 			/// Developer Path animations-Key
 			/// </summary>
 			public const string DeveloperPetPath = "DevPetPath";
+            /// <summary>
+            /// Pets sticks on Window
+            /// </summary>
+            public const string StickOnWindow = "Stick";
 		};
 
 		/// <summary>
