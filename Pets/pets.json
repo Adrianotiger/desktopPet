@@ -1,6 +1,16 @@
 {
   "pets" : [
     {
+      "folder" : "snow",
+      "author" : "Adriano",
+      "lastupdate" : "2026-12-07"
+    },
+    {
+      "folder" : "esheep64_snow",
+      "author" : "Adriano",
+      "lastupdate" : "2026-12-07"
+    },
+    {
       "folder" : "ano",
       "author" : "Gregor Biswanger",
       "lastupdate" : "2026-11-06"
