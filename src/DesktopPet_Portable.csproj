@@ -242,6 +242,9 @@
       <DependentUpon>Install.cs</DependentUpon>
     </Compile>
     <Compile Include="Portable\LocalData.cs" />
+    <Compile Include="Portable\Window95.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>

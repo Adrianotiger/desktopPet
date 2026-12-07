@@ -347,6 +347,15 @@ namespace DesktopPet
 					Save();
 					return true;
 				}
+                else if (float.TryParse(AppSettings[setting].Value, out float ret3))
+                {
+                    if(ret3 < 1.0) // old format, convert to new
+                        ret3 = ret3 * 100;
+                    Properties.Settings.Default[setting] = ret3;
+                    AppSettings[setting].Value = ret3.ToString(CultureInfo.InvariantCulture);
+                    Save();
+                    return true;
+                }
 			}
             return false;
 		}
